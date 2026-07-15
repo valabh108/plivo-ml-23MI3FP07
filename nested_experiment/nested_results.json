@@ -1,0 +1,216 @@
+{
+  "feature_counts": {
+    "full": 275,
+    "acoustic": 266,
+    "compact": 154
+  },
+  "outer_selected_recipes": {
+    "blend_full_strong_h75": 2,
+    "hgb_full_12": 1,
+    "blend_full_regular_h75": 1,
+    "hgb_full_20": 1
+  },
+  "nested_metrics": {
+    "english": {
+      "auc": 0.7234459459459458,
+      "budget_3": {
+        "latency": 1.2879999999999998,
+        "cutoff": 0.03,
+        "threshold": 0.5,
+        "delay": 1.0
+      },
+      "budget_4": {
+        "latency": 1.2619999999999998,
+        "cutoff": 0.04,
+        "threshold": 0.5,
+        "delay": 0.95
+      },
+      "budget_5": {
+        "latency": 1.1899999999999997,
+        "cutoff": 0.05,
+        "threshold": 0.6,
+        "delay": 0.6
+      }
+    },
+    "hindi": {
+      "auc": 0.8077027027027027,
+      "budget_3": {
+        "latency": 0.9559999999999998,
+        "cutoff": 0.03,
+        "threshold": 0.6,
+        "delay": 0.45
+      },
+      "budget_4": {
+        "latency": 0.7899999999999997,
+        "cutoff": 0.04,
+        "threshold": 0.3,
+        "delay": 0.6
+      },
+      "budget_5": {
+        "latency": 0.7499999999999997,
+        "cutoff": 0.05,
+        "threshold": 0.25,
+        "delay": 0.6
+      }
+    }
+  },
+  "final_recipe": {
+    "name": "blend_compact_strong_h75",
+    "components": [
+      [
+        "hgb_compact_20",
+        0.75
+      ],
+      [
+        "rf_compact_8",
+        0.25
+      ]
+    ]
+  },
+  "top_full_data_inner_recipes": [
+    {
+      "recipe": "blend_compact_strong_h75",
+      "robust_objective_ms": 902.3125,
+      "components": [
+        [
+          "hgb_compact_20",
+          0.75
+        ],
+        [
+          "rf_compact_8",
+          0.25
+        ]
+      ],
+      "english_auc": 0.7237162162162162,
+      "hindi_auc": 0.8031081081081082
+    },
+    {
+      "recipe": "hgb_compact_20",
+      "robust_objective_ms": 911.125,
+      "components": [
+        [
+          "hgb_compact_20",
+          1.0
+        ]
+      ],
+      "english_auc": 0.7251351351351352,
+      "hindi_auc": 0.8043243243243243
+    },
+    {
+      "recipe": "blend_compact_strong_h50",
+      "robust_objective_ms": 920.125,
+      "components": [
+        [
+          "hgb_compact_20",
+          0.5
+        ],
+        [
+          "rf_compact_8",
+          0.5
+        ]
+      ],
+      "english_auc": 0.7201351351351352,
+      "hindi_auc": 0.7987162162162161
+    },
+    {
+      "recipe": "blend_full_regular_h75",
+      "robust_objective_ms": 938.125,
+      "components": [
+        [
+          "hgb_full_12",
+          0.75
+        ],
+        [
+          "rf_full_4",
+          0.25
+        ]
+      ],
+      "english_auc": 0.7297972972972973,
+      "hindi_auc": 0.7952702702702703
+    },
+    {
+      "recipe": "blend_full_regular_h50",
+      "robust_objective_ms": 954.25,
+      "components": [
+        [
+          "hgb_full_12",
+          0.5
+        ],
+        [
+          "rf_full_4",
+          0.5
+        ]
+      ],
+      "english_auc": 0.7271621621621622,
+      "hindi_auc": 0.7944594594594595
+    },
+    {
+      "recipe": "hgb_full_12",
+      "robust_objective_ms": 957.5625,
+      "components": [
+        [
+          "hgb_full_12",
+          1.0
+        ]
+      ],
+      "english_auc": 0.7295945945945946,
+      "hindi_auc": 0.7942567567567567
+    },
+    {
+      "recipe": "blend_full_regular_h25",
+      "robust_objective_ms": 958.53125,
+      "components": [
+        [
+          "hgb_full_12",
+          0.25
+        ],
+        [
+          "rf_full_4",
+          0.75
+        ]
+      ],
+      "english_auc": 0.7226351351351351,
+      "hindi_auc": 0.7879054054054053
+    },
+    {
+      "recipe": "blend_compact_strong_h25",
+      "robust_objective_ms": 959.125,
+      "components": [
+        [
+          "hgb_compact_20",
+          0.25
+        ],
+        [
+          "rf_compact_8",
+          0.75
+        ]
+      ],
+      "english_auc": 0.7162162162162162,
+      "hindi_auc": 0.7878378378378378
+    },
+    {
+      "recipe": "rf_compact_8",
+      "robust_objective_ms": 969.03125,
+      "components": [
+        [
+          "rf_compact_8",
+          1.0
+        ]
+      ],
+      "english_auc": 0.7028378378378379,
+      "hindi_auc": 0.767972972972973
+    },
+    {
+      "recipe": "rf_full_8",
+      "robust_objective_ms": 972.78125,
+      "components": [
+        [
+          "rf_full_8",
+          1.0
+        ]
+      ],
+      "english_auc": 0.7031756756756757,
+      "hindi_auc": 0.7660810810810811
+    }
+  ]
+}
